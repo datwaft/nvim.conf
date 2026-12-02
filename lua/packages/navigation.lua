@@ -104,7 +104,7 @@ return {
           {
             name = "rex",
             protocol_version = "^3.0.0",
-            detect = || -> vim.env.REX_SESSION ~= nil and vim.env.REX_BLOCK ~= nil and vim.fn.executable("rex") == 1,
+            detect = || -> vim.env.REX_BLOCK ~= nil,
             move = function(direction, opts)
               const command = "smart_splits_move"
               const timeout = 300
